@@ -1,0 +1,16 @@
+.contact-box {
+  margin-top: 20px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.089);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.089);
+}
+
+.contact-box p {
+  margin: 6px 0;
+  font-size: 16px;
+  color: #6b4862;
+}
+.contact-box a {
+  text-decoration: none;
+  color: inherit;
+}

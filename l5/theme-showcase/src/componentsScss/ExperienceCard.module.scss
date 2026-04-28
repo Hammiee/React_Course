@@ -1,0 +1,36 @@
+@use './styles/theme' as *;
+
+$gap: 12px;
+
+.experienceList {
+  display: flex;
+  flex-direction: column;
+  gap: $gap;
+}
+
+.experienceItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: $gap;
+}
+
+.experienceRole {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+
+  @include themed(color, experience-role);
+}
+
+.experienceCompany {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  opacity: 0.65;
+}
+
+.experiencePeriod {
+  font-size: 0.78rem;
+  white-space: nowrap;
+  opacity: 0.55;
+}

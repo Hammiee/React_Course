@@ -1,0 +1,49 @@
+@use './styles/theme' as *;
+
+$margin: 4px 0 0;
+$diam: 72px;
+
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profileAvatar {
+  width: $diam;
+  height: $diam;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+
+  @include themed(background, avatar);
+}
+
+.profileName {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+
+  @include themed(color, profile-name);
+}
+
+.profileTitle {
+  margin: $margin;
+  font-size: 0.9rem;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.profileLocation {
+  margin: $margin;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}

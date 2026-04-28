@@ -1,0 +1,78 @@
+@use "sass:map";
+
+$themes: (
+  light: (
+    background: #f1f5f9,
+    color: #334155,
+
+    card-bg: #ffffff,
+    card-border: #e2e8f0,
+
+    app-title: #0f172a,
+
+    theme-select-bg: #f8fafc,
+    theme-select-border: #cbd5e1,
+    theme-select-color: #334155,
+
+    avatar: #3b82f6,
+    profile-name: #0f172a,
+
+    heading: #64748b,
+
+    experience-role: #0f172a,
+
+    contact-label: #0f172a,
+  ),
+  dark: (
+    background: #0f172a,
+    color: #94a3b8,
+
+    card-bg: #1e293b,
+    card-border: #334155,
+
+    app-title: #f1f5f9,
+
+    theme-select-bg: #0f172a,
+
+    theme-select-border: #475569,
+    theme-select-color: #e2e8f0,
+
+    avatar: #6366f1,
+    profile-name: #f1f5f9,
+
+    heading: #64748b,
+
+    experience-role: #e2e8f0,
+
+    contact-label: #e2e8f0,
+  ),
+  midnight: (
+    background: #1a1025,
+    color: #c4b5fd,
+
+    card-bg: #261838,
+    card-border: #3b2756,
+
+    app-title: #e9d5ff,
+
+    theme-select-bg: #1a1025,
+    theme-select-border: #5b21b6,
+    theme-select-color: #e9d5ff,
+
+    avatar: #7c3aed,
+    profile-name: #e9d5ff,
+
+    heading: #8b5cf6,
+    experience-role: #e9d5ff,
+
+    contact-label: #c4b5fd,
+  ),
+);
+
+@mixin themed($prop, $token) {
+  @each $name, $palette in $themes {
+    :global(.theme-#{$name}) & {
+      #{$prop}: map.get($palette, $token);
+    }
+  }
+}

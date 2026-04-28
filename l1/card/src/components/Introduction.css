@@ -1,0 +1,20 @@
+.name {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.role {
+  font-size: 20px;
+  color: #a100a7;
+  font-weight: 600;
+  margin: 0;
+}
+
+.company {
+  font-size: 16px;
+  font-weight: 300;
+  margin: 0;
+}

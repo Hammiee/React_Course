@@ -1,0 +1,20 @@
+@use './styles/theme' as *;
+
+.card {
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid;
+
+  @include themed(background, card-bg);
+  @include themed(border-color, card-border);
+}
+
+.heading {
+  margin: 0 0 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+
+  @include themed(color, heading);
+}

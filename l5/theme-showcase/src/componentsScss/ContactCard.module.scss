@@ -1,0 +1,19 @@
+@use './styles/theme' as *;
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contactItem {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.contactLabel {
+  font-weight: 600;
+  margin-right: 6px;
+
+  @include themed(color, contact-label);
+}

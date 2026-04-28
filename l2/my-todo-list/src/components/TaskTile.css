@@ -1,0 +1,55 @@
+.buttons{
+  display:flex;
+  gap:10px;
+  margin-top: auto;
+  justify-content: center;
+}
+
+.tile {
+  width:300px;
+  min-height:80px;
+
+  border:1px solid #444444;
+  padding:15px;
+  border-radius:8px;
+  box-shadow:0 6px 12px rgba(0,0,0,0.25);
+  
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+
+}
+
+.tile.todo {
+  background-color:#290031;
+}
+
+.tile.completed {
+  background:#1e1e1e;
+
+  opacity:0.5;
+  text-decoration:line-through;
+}
+
+.tile h2{
+  word-break:break-word;
+  overflow-wrap:break-word;
+  max-width:100%;
+}
+
+.tile p{
+  word-break:break-word;
+  overflow-wrap:break-word;
+  white-space:pre-wrap;
+}
+
+.dragHandle{
+  cursor:grab;
+  font-size:18px;
+  margin-bottom:6px;
+  width:fit-content;
+}
+
+.dragHandle:active{
+  cursor:grabbing;
+}

@@ -1,0 +1,10 @@
+.skillbox {
+    background-color: rgba(124, 19, 128, 0.151);
+    border-radius: 10px;
+    border: 1px solid rgba(194, 83, 161, 0.37);
+    padding: 2px 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: rgb(194, 83, 160);
+    
+}

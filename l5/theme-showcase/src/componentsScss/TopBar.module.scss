@@ -1,0 +1,29 @@
+@use './styles/theme.scss' as *;
+
+.topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.appTitle {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+
+    @include themed(color, app-title);
+}
+
+.themeSelect {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  @include themed(background, theme-select-bg);
+  @include themed(border-color, theme-select-border);
+  @include themed(color, theme-select-color);
+}

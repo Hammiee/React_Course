@@ -1,0 +1,27 @@
+@use './styles/theme' as *;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 32px 16px;
+
+  @include themed(background, background);
+  @include themed(color, color);
+}
+
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
